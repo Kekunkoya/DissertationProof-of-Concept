@@ -1,4 +1,4 @@
-/* HSAN PoC v7: agency case data-collection point (pilot) and Developer-page documentation.
+/* HSAN PoC : agency case data-collection point (pilot) and Developer-page documentation.
    Browser memory only: nothing is stored or sent. No names, addresses or free text are collected. */
 (function(){
 'use strict';
